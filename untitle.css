@@ -339,3 +339,45 @@ footer {
 	padding-left: 202px;
     border-radius: 30px;
 }
+
+/* Блок о событии с видеороликом */
+
+.about_the_event {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+
+    padding: 60px 10%;
+    max-height: none;
+}
+
+.aboutText {
+    flex: 1;
+    width: auto;
+    min-width: 0;
+    line-height: 1.8;
+}
+
+.aboutText .h1 {
+    padding-left: 0;
+}
+
+.aboutText .h2 {
+    padding-left: 0;
+    font-size: 20px;
+}
+
+.video {
+    flex: 1;
+    min-width: 0;
+    padding: 0;
+}
+
+.festival-video {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(74, 74, 205, 0.4);
+}
