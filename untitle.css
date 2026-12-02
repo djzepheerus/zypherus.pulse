@@ -124,8 +124,9 @@ body {
 /* Блок с видео и текстом */
 .posterText {
     width: 445px;
-    height: auto;
+    min-height: 410px;
     padding: 15px 20px 20px;
+
     position: relative;
     background-color: rgba(72, 126, 74, 0.17);
     border-radius: 30px;
