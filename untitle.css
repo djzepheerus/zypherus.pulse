@@ -126,7 +126,6 @@ body {
     width: 818px;
     height: 355x;
     padding: 15px 20px 20px;
-
     position: relative;
     background-color: rgba(72, 126, 74, 0.17);
     border-radius: 30px;
@@ -136,8 +135,8 @@ body {
 
 .festival-video {
     display: block;
-    width: 818px;
-    height: auto;
+    width: inherit;
+    height: inherit;
     object-fit: cover;
     margin: 0 auto 12px;
 }
