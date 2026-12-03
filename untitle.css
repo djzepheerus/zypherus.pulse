@@ -136,7 +136,7 @@ body {
 
 .festival-video {
     display: block;
-    width: 260px;
+    width: auto px;
     height: 168px;
     object-fit: cover;
     margin: 0 auto 12px;
