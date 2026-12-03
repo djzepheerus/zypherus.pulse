@@ -26,11 +26,16 @@
     </header>
 
     <main>
+        <!-- Главный экран -->
         <section class="hero" id="main">
             <div class="posterText">
                 <video class="festival-video"
                        src="pictures/pulse.add.mp4"
-                       autoplay muted loop playsinline controls>
+                       autoplay
+                       muted
+                       loop
+                       playsinline
+                       controls>
                 </video>
 
                 <div class="h1">Свет, музыка, ночь</div>
@@ -45,9 +50,11 @@
             </div>
         </section>
 
+        <!-- О событии -->
         <section class="about_the_event" id="event">
             <div class="aboutText">
                 <div class="h1">О событии</div>
+
                 <div class="h2">
                     <p>
                         Эта ночь станет путешествием сквозь свет, звук и атмосферу города,
@@ -60,7 +67,9 @@
                         визуальные эффекты и световые волны, превращая зал в настоящую
                         арт-инсталляцию, где музыка и графика сливаются в единое целое.
                     </p>
+
                     <br>
+
                     <p>
                         <span class="h3" style="color: #B7B7FF">
                             12 октября в 22:00, Клуб “Гипноз” - ты станешь частью неоновой истории!
@@ -74,20 +83,29 @@
             </div>
         </section>
 
+        <!-- Исполнители -->
         <section id="artists" class="artists">
             <div class="h1">Исполнители</div>
 
             <nav>
                 <ul class="spisokKnopok">
-                    <li><button class="artist-btn active" data-index="0">DJ Nova</button></li>
-                    <li><button class="artist-btn" data-index="1">Luna Echo</button></li>
-                    <li><button class="artist-btn" data-index="2">PixelWave</button></li>
+                    <li>
+                        <button class="artist-btn active" data-index="0">DJ Nova</button>
+                    </li>
+                    <li>
+                        <button class="artist-btn" data-index="1">Luna Echo</button>
+                    </li>
+                    <li>
+                        <button class="artist-btn" data-index="2">PixelWave</button>
+                    </li>
                 </ul>
             </nav>
 
             <div class="artists-container">
+                <!-- DJ Nova -->
                 <div class="artist-card active" data-index="0">
                     <img class="artist-photo" src="pictures/DJ_Nova.jpg" alt="DJ Nova">
+
                     <div class="artist-info">
                         <p class="p1" style="color: #AAAAC0">
                             Мастер синтвейва и электрохауса, сочетающий ретро-биты с современным
@@ -96,15 +114,19 @@
                             оживает — каждый ритм проникает под кожу и заставляет двигаться
                             даже тех, кто пришёл просто «посмотреть».
                         </p>
+
                         <br>
+
                         <p class="p1" style="color: #AAAAC0">
                             Жанры: Синтвейв, ретровейв, Электрохаус
                         </p>
                     </div>
                 </div>
 
+                <!-- Luna Echo -->
                 <div class="artist-card" data-index="1">
                     <img class="artist-photo" src="pictures/luna.jpg" alt="Luna Echo">
+
                     <div class="artist-info">
                         <p class="p1" style="color: #AAAAC0">
                             Luna Echo — загадочная архитекторша звука, которая смешивает
@@ -113,15 +135,19 @@
                             туманные, но с чётким битом, который будто ведёт тебя за руку
                             через неоновые переулки. Это музыка, которая не давит — она растворяет.
                         </p>
+
                         <br>
+
                         <p class="p1" style="color: #AAAAC0">
                             Жанры: Дримвейв, даунтемпо, атмосферный поп
                         </p>
                     </div>
                 </div>
 
+                <!-- PixelWave -->
                 <div class="artist-card" data-index="2">
                     <img class="artist-photo" src="pictures/pixelwave.jpg" alt="PixelWave">
+
                     <div class="artist-info">
                         <p class="p1" style="color: #AAAAC0">
                             PixelWave — настоящий кибер-шаман, превращающий цифровой шум
@@ -131,7 +157,9 @@
                             танцпол становится уровнем, а публика — игроками, и каждый звук
                             ощущается как бонус, который попал прямо в душу.
                         </p>
+
                         <br>
+
                         <p class="p1" style="color: #AAAAC0">
                             Жанры: Чиптюн, глитч-хоп, битпоп
                         </p>
@@ -140,6 +168,7 @@
             </div>
         </section>
 
+        <!-- Покупка билетов -->
         <div class="pay-frame" id="tickets">
             <button class="pay-btn">Купить билет</button>
         </div>
