@@ -113,6 +113,7 @@ body {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+
     display: flex;
     align-items: center;
     padding-left: 10%;
@@ -121,11 +122,12 @@ body {
     z-index: 1;
 }
 
-/* Блок с видео и текстом */
+/* Блок с новым видео и текстом */
 .posterText {
-    width: 818px;
-    height: 355x;
+    width: 480px;
+    min-height: 410px;
     padding: 15px 20px 20px;
+
     position: relative;
     background-color: rgba(72, 126, 74, 0.17);
     border-radius: 30px;
@@ -135,12 +137,25 @@ body {
 
 .festival-video {
     display: block;
-    width: inherit;
-    height: 360px;
+    width: 260px;
+    height: 168px;
     object-fit: cover;
     margin: 0 auto 12px;
 }
 
+.posterText .h1 {
+    font-size: 22px;
+    padding: 0;
+    color: white;
+}
+
+.posterText .h2 {
+    font-size: 14px;
+    padding: 0;
+    line-height: 1.4;
+}
+
+/* Общие заголовки и текст */
 .h1 {
     font-size: 40px;
     padding: 30px;
@@ -150,17 +165,6 @@ body {
 .h2 {
     font-size: 24px;
     padding-left: 30px;
-}
-
-.posterText .h1 {
-    font-size: 22px;
-    padding: 0;
-}
-
-.posterText .h2 {
-    font-size: 14px;
-    padding: 0;
-    line-height: 1.4;
 }
 
 .h3 {
@@ -187,8 +191,8 @@ body {
 }
 
 .video {
-    padding-right: 90px;
     padding: 30px;
+    padding-right: 90px;
 }
 
 /* Исполнители */
@@ -196,15 +200,6 @@ body {
     padding-right: 202px;
     padding-left: 202px;
     border-radius: 30px;
-}
-
-.spisokKnopok {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    list-style: none;
-    margin-top: 10px;
-    margin-bottom: 30px;
 }
 
 .artists-container {
@@ -231,6 +226,25 @@ body {
     object-fit: cover;
     border-radius: 15px;
     margin-right: 40px;
+}
+
+.artist-info {
+    flex: 1;
+}
+
+.p1 {
+    padding-top: 25px;
+    font-size: 24px;
+}
+
+/* Кнопки переключения исполнителей */
+.spisokKnopok {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    margin-top: 10px;
+    margin-bottom: 30px;
 }
 
 .artist-btn {
@@ -261,11 +275,6 @@ body {
     background-color: #0C0C1C;
     box-shadow: 0px 4px 30px 0 #4A4ACD;
     border: 1px solid rgba(74, 74, 205, 0.5);
-}
-
-.p1 {
-    padding-top: 25px;
-    font-size: 24px;
 }
 
 /* Кнопка покупки билета */
@@ -316,6 +325,7 @@ footer {
     padding-top: 30px;
 }
 
+/* Общие настройки кнопок */
 button {
     border: none;
     outline: none;
